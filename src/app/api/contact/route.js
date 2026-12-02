@@ -52,7 +52,7 @@ export async function POST(request) {
   const fromAddress =
     process.env.CONTACT_FROM_EMAIL || "Shey Collective <onboarding@resend.dev>";
   const toAddress =
-    process.env.CONTACT_TO_EMAIL || "shehara.madurawala@icloud.com";
+    process.env.CONTACT_TO_EMAIL || "sheycollectivelk@gmail.com";
 
   const { error } = await resend.emails.send({
     from: fromAddress,

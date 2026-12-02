@@ -124,10 +124,10 @@ export default function Contact() {
               <ul className="space-y-4 text-sm text-neutral-500 font-light">
                 <li>
                   <a
-                    href="mailto:shehara.madurawala@icloud.com"
+                    href="mailto:sheycollectivelk@gmail.com"
                     className="hover:text-white transition-colors"
                   >
-                    shehara.madurawala@icloud.com
+                    sheycollectivelk@gmail.com
                   </a>
                 </li>
                 <li>
