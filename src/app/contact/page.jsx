@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Mail, MapPin, Instagram, Linkedin, ArrowRight } from "lucide-react";
 import { useState } from "react";
 import Link from "next/link";
+import WhatsAppIcon from "../../components/WhatsAppIcon";
 
 export default function Contact() {
   const [focusedField, setFocusedField] = useState(null);
@@ -145,7 +146,11 @@ export default function Contact() {
                     icon={Instagram}
                     label="Instagram"
                   />
-                  
+                  <SocialLink
+                    href="https://wa.me/94711835087"
+                    icon={WhatsAppIcon}
+                    label="WhatsApp"
+                  />
                 </li>
               </ul>
             </div>

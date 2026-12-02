@@ -8,6 +8,7 @@ import {
   Facebook,
   ArrowUp,
 } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -114,6 +115,10 @@ export default function Footer() {
             <SocialIcon
               icon={Facebook}
               href="#"
+            />
+            <SocialIcon
+              icon={WhatsAppIcon}
+              href="https://wa.me/94711835087"
             />
           </div>
 
